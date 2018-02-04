@@ -1,1 +1,1 @@
-foo
+See: [Packaging Gooey as a Distributable Application](http://chriskiehl.com/article/packaging-gooey-with-pyinstaller/)
