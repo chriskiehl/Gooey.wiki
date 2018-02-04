@@ -1,6 +1,7 @@
 # Welcome to the Gooey wiki!
 
-Testin things out.
+ * [Packaging Gooey](https://github.com/chriskiehl/Gooey/wiki/Packaging-Gooey)
+ * [Troubleshooting WxPython Installation](https://github.com/chriskiehl/Gooey/wiki/Troubleshooting-WxPython-Installation)
 
 # Examples
 
