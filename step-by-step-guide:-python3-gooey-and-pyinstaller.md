@@ -51,7 +51,7 @@ if __name__ == '__main__':
     print("Done")
 ```
 
-## 3. Add the build.spec file
+## 4. Add the build.spec file
 Now you need a 'build.spec' file collecting all the informations needed by pyinstaller to build the .exe file
 Remember to change these lines according to your script path `a = Analysis([r'test.py'], pathex=[r'C:\mybuildingdir'],` and this line according your app name `name='mytestapp',`
 ```
@@ -87,7 +87,7 @@ exe = EXE(pyz,
           icon=os.path.join(gooey_root, 'images', 'program_icon.ico'))
 ```
 
-## 4. Make sure your script works as expected
+## 5. Make sure your script works as expected
 Before building the .exe you want to make sure your python script works and your interface appears as you expected.
 Use the miniconda3 'Anaconda Power Shell Prompt' again to move inside your building directory and execute your python script.
 ``` 
@@ -95,7 +95,7 @@ Use the miniconda3 'Anaconda Power Shell Prompt' again to move inside your build
 > python test.py
 ```
 
-## 5. Build your .exe 
+## 6. Build your .exe 
 Again from the miniconda3 'Anaconda Power Shell Prompt', go inside your building directory and build it!
 ```
 > cd c:\mybuildingdir
