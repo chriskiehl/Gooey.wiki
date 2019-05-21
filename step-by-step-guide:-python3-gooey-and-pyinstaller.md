@@ -1,4 +1,4 @@
-This is a step-by-step guide to release a working portable windows .exe executable from your Python3 script using gooey and pyinstaller. Tested on Windows 10. 
+This is a step-by-step guide to release a working portable windows .exe executable from your Python3 script using gooey and pyinstaller. Tested on Windows 10 , gooey v1.0.2 and pyinstaller v3.4 . 
 
 ## 1. Install Miniconda3 
 
