@@ -13,7 +13,7 @@ Open the miniconda3 'Anaconda Power Shell Prompt' from your Applications under t
 > pip install pyinstaller
 ```
 
-## 3. Create your building directory python scripts
+## 3. Create your building directory and python scripts
 Create a folder for your project (for example: c:\mybuildingdir ) and place there your python3 script here. 
 Your python script needs 'argparse' library to manage input parameters (ArgumentParser or GooeyParser function) and 'gooey' library for the graphical interface. 
 This is a minimal example 'test.py' script. It just asks for 3 parameters and prints "Done". 
