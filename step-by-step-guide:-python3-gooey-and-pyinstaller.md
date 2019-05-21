@@ -52,7 +52,7 @@ if __name__ == '__main__':
 ```
 
 ## 4. Add the build.spec file
-Now you need a 'build.spec' file collecting all the informations needed by pyinstaller to build the .exe file
+Now you need a 'build.spec' file collecting all the informations needed by pyinstaller to build the .exe file.
 Remember to change these lines according to your script path `a = Analysis([r'test.py'], pathex=[r'C:\mybuildingdir'],` and this line according your app name `name='mytestapp',`
 ```
 > cat build.spec
