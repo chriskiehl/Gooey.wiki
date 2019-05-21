@@ -31,11 +31,11 @@ sys.stdout = nonbuffered_stdout
 @Gooey(program_name="Mytestprogram")
 def parse_args():
     parser = ArgumentParser(description='Add description here')
-    parser.add_argument('data_file1',
+    parser.add_argument('infile',
                         action='store',
                         default='infile1.txt',
                         help="Input file")
-    parser.add_argument('output_directory',
+    parser.add_argument('outdir',
                         action='store',
                         default='outdir',
                         help="Output directory")
