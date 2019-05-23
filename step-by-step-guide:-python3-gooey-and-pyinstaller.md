@@ -19,6 +19,8 @@ Your python script needs 'argparse' library to manage input parameters (Argument
 This is a minimal example 'test.py' script. It just asks for 3 parameters and prints "Done". 
 
 ```
+> mkdir c:\mybuildingdir
+> cd c:\mybuildingdir
 > cat test.py
 from argparse import ArgumentParser
 from gooey import Gooey
@@ -55,6 +57,7 @@ if __name__ == '__main__':
 Now you need a 'build.spec' file collecting all the informations needed by pyinstaller to build the .exe file.
 Remember to change these lines according to your script path `a = Analysis([r'test.py'], pathex=[r'C:\mybuildingdir'],` and this line according your app name `name='mytestapp',`
 ```
+> cd c:\mybuildingdir
 > cat build.spec
 import gooey
 gooey_root = os.path.dirname(gooey.__file__)
