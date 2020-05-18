@@ -1,9 +1,17 @@
 # Welcome to the Gooey wiki!
 
+## Installation
+
+In addition to the officially supported `pip install Gooey`, the following is also available:
+
+  * conda: `conda install Gooey -c conda-forge`
+
+## Articles
+
  * [Packaging Gooey](https://github.com/chriskiehl/Gooey/wiki/Packaging-Gooey)
  * [Troubleshooting WxPython Installation](https://github.com/chriskiehl/Gooey/wiki/Troubleshooting-WxPython-Installation)
 
-# Examples
+## Examples
 
 Examples of Gooey apps done - add yours here!
 
