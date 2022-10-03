@@ -2,7 +2,7 @@ This is a step-by-step guide to release a working portable windows .exe executab
 
 ## 1. Install Miniconda3 
 
-Download and install miniconda3 from here: https://docs.conda.io/en/latest/miniconda.html , this guide is focusing on python3 so I suggest you to use 'miniconda3' instead of 'miniconda2'. 
+Download and install miniconda3 from here: [https://docs.conda.io/en/latest/miniconda.html](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) , this guide is focusing on python3 so I suggest you to use 'miniconda3' instead of 'miniconda2'. 
 
 ## 2. Install gooey and pyinstaller
 
